@@ -18,6 +18,7 @@ return function()
     t("vmauth_v1beta1"),
     t("vmcluster_v1beta1"),
     t("vmdistributed_v1alpha1"),
+    t("vmestimator_v1"),
     t("vmnodescrape_v1beta1"),
     t("vmpodscrape_v1beta1"),
     t("vmprobe_v1beta1"),
