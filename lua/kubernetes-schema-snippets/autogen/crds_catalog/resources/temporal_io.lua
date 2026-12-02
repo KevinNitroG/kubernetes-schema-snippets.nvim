@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("clusterconnection_v1alpha1"),
     t("connection_v1alpha1"),
     t("temporalcluster_v1beta1"),
     t("temporalclusterclient_v1beta1"),
