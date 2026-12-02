@@ -11,6 +11,8 @@ return function()
     t("role_v1alpha1"),
     t("servicelinkedrole_v1alpha1"),
     t("user_v1alpha1"),
+    t("workloadidentityprovider_v1alpha1"),
+    t("workloadidentitytemplate_v1alpha1"),
     i(nil, "resource"),
   }
 end
