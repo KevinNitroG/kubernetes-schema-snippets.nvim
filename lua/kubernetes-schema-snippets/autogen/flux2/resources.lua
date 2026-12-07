@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("alert-notification-v1"),
     t("alert-notification-v1beta1"),
     t("alert-notification-v1beta2"),
     t("alert-notification-v1beta3"),
@@ -44,6 +45,7 @@ return function()
     t("kustomization-kustomize-v1beta2"),
     t("ocirepository-source-v1"),
     t("ocirepository-source-v1beta2"),
+    t("provider-notification-v1"),
     t("provider-notification-v1beta1"),
     t("provider-notification-v1beta2"),
     t("provider-notification-v1beta3"),
