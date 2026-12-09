@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("customconstraint_v1beta1"),
     t("policy_v1beta1"),
     i(nil, "resource"),
   }

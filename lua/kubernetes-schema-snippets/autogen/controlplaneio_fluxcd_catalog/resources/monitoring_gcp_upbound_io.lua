@@ -9,6 +9,7 @@ return function()
     t("dashboard_v1beta1"),
     t("group_v1beta1"),
     t("metricdescriptor_v1beta2"),
+    t("monitoredproject_v1beta1"),
     t("notificationchannel_v1beta2"),
     t("service_v1beta2"),
     t("slo_v1beta2"),

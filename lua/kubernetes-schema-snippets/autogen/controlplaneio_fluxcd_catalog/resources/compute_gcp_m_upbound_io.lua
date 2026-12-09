@@ -51,6 +51,7 @@ return function()
     t("nodetemplate_v1beta1"),
     t("packetmirroring_v1beta1"),
     t("perinstanceconfig_v1beta1"),
+    t("projectcloudarmortier_v1beta1"),
     t("projectdefaultnetworktier_v1beta1"),
     t("projectmetadata_v1beta1"),
     t("projectmetadataitem_v1beta1"),

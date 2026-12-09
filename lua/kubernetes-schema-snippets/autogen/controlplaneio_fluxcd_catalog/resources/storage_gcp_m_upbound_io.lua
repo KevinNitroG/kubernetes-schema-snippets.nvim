@@ -14,6 +14,7 @@ return function()
     t("defaultobjectaccesscontrol_v1beta1"),
     t("defaultobjectacl_v1beta1"),
     t("hmackey_v1beta1"),
+    t("insightsreportconfig_v1beta1"),
     t("managedfolder_v1beta1"),
     t("managedfolderiammember_v1beta1"),
     t("notification_v1beta1"),
