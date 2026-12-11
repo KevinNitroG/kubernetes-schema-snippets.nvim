@@ -5,8 +5,8 @@ local i = ls.insert_node
 return function()
   return {
     t("flexibledatabase_v1beta1"),
-    t("flexibleserver_v1beta1"),
     t("flexibleserver_v1beta2"),
+    t("flexibleserver_v1beta3"),
     t("flexibleserveractivedirectoryadministrator_v1beta1"),
     t("flexibleserverconfiguration_v1beta1"),
     t("flexibleserverfirewallrule_v1beta1"),

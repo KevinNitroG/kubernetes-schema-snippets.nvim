@@ -5,6 +5,7 @@ local i = ls.insert_node
 return function()
   return {
     t("sentinelalertrulefusion_v1beta1"),
+    t("sentinelalertrulefusion_v1beta2"),
     t("sentinelalertrulemachinelearningbehavioranalytics_v1beta1"),
     t("sentinelalertrulemssecurityincident_v1beta1"),
     t("sentinelautomationrule_v1beta1"),

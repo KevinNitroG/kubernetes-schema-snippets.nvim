@@ -6,6 +6,7 @@ return function()
   return {
     t("endpoint_v1beta1"),
     t("frontdoorcustomdomain_v1beta1"),
+    t("frontdoorcustomdomain_v1beta2"),
     t("frontdoorcustomdomainassociation_v1beta1"),
     t("frontdoorendpoint_v1beta1"),
     t("frontdoorfirewallpolicy_v1beta1"),
@@ -14,6 +15,7 @@ return function()
     t("frontdoorprofile_v1beta1"),
     t("frontdoorroute_v1beta1"),
     t("frontdoorrule_v1beta1"),
+    t("frontdoorrule_v1beta2"),
     t("frontdoorruleset_v1beta1"),
     t("frontdoorsecret_v1beta1"),
     t("frontdoorsecuritypolicy_v1beta1"),

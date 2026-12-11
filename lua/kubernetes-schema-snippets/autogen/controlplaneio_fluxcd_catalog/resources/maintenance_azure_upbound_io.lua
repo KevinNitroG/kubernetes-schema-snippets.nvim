@@ -6,7 +6,6 @@ return function()
   return {
     t("maintenanceassignmentdedicatedhost_v1beta1"),
     t("maintenanceassignmentvirtualmachine_v1beta1"),
-    t("maintenanceconfiguration_v1beta1"),
     t("maintenanceconfiguration_v1beta2"),
     i(nil, "resource"),
   }

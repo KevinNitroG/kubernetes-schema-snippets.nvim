@@ -8,6 +8,7 @@ return function()
     t("cluster_v1beta1"),
     t("consumergroup_v1beta1"),
     t("eventhub_v1beta1"),
+    t("eventhub_v1beta2"),
     t("eventhubnamespace_v1beta1"),
     t("namespaceauthorizationrule_v1beta1"),
     t("namespacedisasterrecoveryconfig_v1beta1"),

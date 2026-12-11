@@ -6,11 +6,13 @@ return function()
   return {
     t("managementgrouppolicyassignment_v1beta1"),
     t("managementgrouppolicyexemption_v1beta1"),
+    t("managementgrouppolicysetdefinition_v1beta1"),
     t("managementlock_v1beta1"),
     t("pimactiveroleassignment_v1beta1"),
     t("pimeligibleroleassignment_v1beta1"),
     t("policydefinition_v1beta1"),
     t("policysetdefinition_v1beta1"),
+    t("policysetdefinition_v1beta2"),
     t("resourcegrouppolicyassignment_v1beta1"),
     t("resourcegrouppolicyexemption_v1beta1"),
     t("resourcepolicyassignment_v1beta1"),

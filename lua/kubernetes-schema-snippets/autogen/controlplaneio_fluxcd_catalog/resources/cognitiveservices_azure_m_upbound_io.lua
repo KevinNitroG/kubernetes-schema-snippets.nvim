@@ -14,7 +14,6 @@ return function()
     t("accountproject_v1beta1"),
     t("accountraiblocklist_v1beta1"),
     t("accountraipolicy_v1beta1"),
-    t("aiservices_v1beta1"),
     t("deployment_v1beta1"),
     i(nil, "resource"),
   }

@@ -9,6 +9,7 @@ return function()
     t("snapshot_v1beta1"),
     t("snapshotpolicy_v1beta1"),
     t("volume_v1beta1"),
+    t("volume_v1beta2"),
     i(nil, "resource"),
   }
 end

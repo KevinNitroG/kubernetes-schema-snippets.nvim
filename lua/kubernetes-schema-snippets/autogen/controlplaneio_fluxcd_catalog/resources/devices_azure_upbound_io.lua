@@ -4,11 +4,9 @@ local i = ls.insert_node
 
 return function()
   return {
-    t("iothub_v1beta1"),
     t("iothub_v1beta2"),
     t("iothubcertificate_v1beta1"),
     t("iothubconsumergroup_v1beta1"),
-    t("iothubdps_v1beta1"),
     t("iothubdps_v1beta2"),
     t("iothubdpscertificate_v1beta1"),
     t("iothubdpssharedaccesspolicy_v1beta1"),

@@ -14,8 +14,10 @@ return function()
     t("siterecoverynetworkmapping_v1beta1"),
     t("siterecoveryprotectioncontainer_v1beta1"),
     t("siterecoveryprotectioncontainermapping_v1beta1"),
+    t("siterecoveryprotectioncontainermapping_v1beta2"),
     t("siterecoveryreplicationpolicy_v1beta1"),
     t("vault_v1beta1"),
+    t("vault_v1beta2"),
     i(nil, "resource"),
   }
 end

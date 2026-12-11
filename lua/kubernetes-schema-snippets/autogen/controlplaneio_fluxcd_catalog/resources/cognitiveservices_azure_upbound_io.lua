@@ -4,7 +4,6 @@ local i = ls.insert_node
 
 return function()
   return {
-    t("account_v1beta1"),
     t("account_v1beta2"),
     t("accountconnectionaccountkey_v1beta1"),
     t("accountconnectionaccountmanagedidentity_v1beta1"),
@@ -15,8 +14,6 @@ return function()
     t("accountproject_v1beta1"),
     t("accountraiblocklist_v1beta1"),
     t("accountraipolicy_v1beta1"),
-    t("aiservices_v1beta1"),
-    t("deployment_v1beta1"),
     t("deployment_v1beta2"),
     i(nil, "resource"),
   }

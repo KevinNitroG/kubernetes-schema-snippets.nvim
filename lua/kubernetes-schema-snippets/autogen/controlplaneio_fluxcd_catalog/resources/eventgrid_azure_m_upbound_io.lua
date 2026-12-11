@@ -8,9 +8,12 @@ return function()
     t("domaintopic_v1beta1"),
     t("eventgridnamespace_v1beta1"),
     t("eventsubscription_v1beta1"),
+    t("eventsubscription_v1beta2"),
     t("partnerconfiguration_v1beta1"),
     t("systemtopic_v1beta1"),
+    t("systemtopic_v1beta2"),
     t("systemtopiceventsubscription_v1beta1"),
+    t("systemtopiceventsubscription_v1beta2"),
     t("topic_v1beta1"),
     i(nil, "resource"),
   }

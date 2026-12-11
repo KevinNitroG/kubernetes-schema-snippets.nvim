@@ -5,6 +5,7 @@ local i = ls.insert_node
 return function()
   return {
     t("account_v1beta1"),
+    t("account_v1beta2"),
     t("cassandracluster_v1beta1"),
     t("cassandradatacenter_v1beta1"),
     t("cassandrakeyspace_v1beta1"),

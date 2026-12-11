@@ -9,6 +9,7 @@ return function()
     t("containerconnectedregistry_v1beta1"),
     t("credentialset_v1beta1"),
     t("registry_v1beta1"),
+    t("registry_v1beta2"),
     t("scopemap_v1beta1"),
     t("token_v1beta1"),
     t("tokenpassword_v1beta1"),

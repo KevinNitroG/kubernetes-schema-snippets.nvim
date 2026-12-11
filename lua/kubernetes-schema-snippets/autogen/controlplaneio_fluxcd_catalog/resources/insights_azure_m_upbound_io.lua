@@ -5,6 +5,7 @@ local i = ls.insert_node
 return function()
   return {
     t("applicationinsights_v1beta1"),
+    t("applicationinsights_v1beta2"),
     t("applicationinsightsanalyticsitem_v1beta1"),
     t("applicationinsightsapikey_v1beta1"),
     t("applicationinsightssmartdetectionrule_v1beta1"),
@@ -19,6 +20,7 @@ return function()
     t("monitordatacollectionrule_v1beta1"),
     t("monitordatacollectionruleassociation_v1beta1"),
     t("monitordiagnosticsetting_v1beta1"),
+    t("monitordiagnosticsetting_v1beta2"),
     t("monitormetricalert_v1beta1"),
     t("monitorprivatelinkscope_v1beta1"),
     t("monitorprivatelinkscopedservice_v1beta1"),

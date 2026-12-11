@@ -9,11 +9,12 @@ return function()
     t("loganalyticsdatasourcewindowsperformancecounter_v1beta1"),
     t("loganalyticslinkedservice_v1beta1"),
     t("loganalyticslinkedstorageaccount_v1beta1"),
+    t("loganalyticslinkedstorageaccount_v1beta2"),
     t("loganalyticsquerypack_v1beta1"),
     t("loganalyticsquerypackquery_v1beta1"),
     t("loganalyticssavedsearch_v1beta1"),
-    t("workspace_v1beta1"),
     t("workspace_v1beta2"),
+    t("workspace_v1beta3"),
     i(nil, "resource"),
   }
 end

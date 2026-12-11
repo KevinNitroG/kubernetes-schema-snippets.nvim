@@ -5,7 +5,6 @@ local i = ls.insert_node
 return function()
   return {
     t("authorizationrule_v1beta1"),
-    t("notificationhub_v1beta1"),
     t("notificationhub_v1beta2"),
     t("notificationhubnamespace_v1beta1"),
     i(nil, "resource"),

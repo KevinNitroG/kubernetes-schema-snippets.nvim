@@ -4,7 +4,6 @@ local i = ls.insert_node
 
 return function()
   return {
-    t("configuration_v1beta1"),
     t("configuration_v1beta2"),
     t("key_v1beta1"),
     i(nil, "resource"),
