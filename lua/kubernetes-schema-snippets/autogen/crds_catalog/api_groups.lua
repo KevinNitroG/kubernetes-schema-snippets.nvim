@@ -284,6 +284,7 @@ return function()
     t("frontendobservability.grafana.o.crossplane.io"),
     t("gameservices.cnrm.cloud.google.com"),
     t("garage.rajsingh.info"),
+    t("gateway.elbproxy.aws"),
     t("gateway.envoyproxy.io"),
     t("gateway.k8s.aws"),
     t("gateway.kgateway.dev"),
