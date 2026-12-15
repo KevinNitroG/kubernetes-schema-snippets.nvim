@@ -11,6 +11,7 @@ return function()
     t("iamdenypolicy_v1alpha1"),
     t("iampartialpolicy_v1beta1"),
     t("iampolicy_v1beta1"),
+    t("iampolicybinding_v1alpha1"),
     t("iampolicymember_v1beta1"),
     t("iamprincipalaccessboundarypolicy_v1alpha1"),
     t("iamserviceaccount_v1beta1"),

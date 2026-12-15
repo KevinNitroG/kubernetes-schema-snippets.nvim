@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("redisaclpolicy_v1alpha1"),
     t("rediscluster_v1alpha1"),
     t("rediscluster_v1beta1"),
     t("redisclusterendpoint_v1alpha1"),

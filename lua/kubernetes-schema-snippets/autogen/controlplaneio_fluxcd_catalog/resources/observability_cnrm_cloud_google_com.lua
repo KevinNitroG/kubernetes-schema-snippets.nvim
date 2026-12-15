@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("observabilitylink_v1alpha1"),
     t("observabilitytracescope_v1alpha1"),
     i(nil, "resource"),
   }

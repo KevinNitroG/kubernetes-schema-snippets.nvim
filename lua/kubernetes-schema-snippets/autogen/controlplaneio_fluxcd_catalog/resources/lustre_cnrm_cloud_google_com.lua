@@ -4,9 +4,9 @@ local i = ls.insert_node
 
 return function()
   return {
-    t("visionproduct_v1alpha1"),
-    t("visionproductset_v1alpha1"),
-    t("visionreferenceimage_v1alpha1"),
+    t("lustredirectorypolicy_v1alpha1"),
+    t("lustreinstance_v1alpha1"),
+    t("lustremirror_v1alpha1"),
     i(nil, "resource"),
   }
 end

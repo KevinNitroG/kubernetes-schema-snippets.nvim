@@ -14,6 +14,7 @@ return function()
     t("dialogflowflow_v1alpha1"),
     t("dialogflowfulfillment_v1alpha1"),
     t("dialogflowgenerator_v1alpha1"),
+    t("dialogflowgeneratorevaluation_v1alpha1"),
     t("dialogflowintent_v1alpha1"),
     t("dialogflowknowledgebase_v1alpha1"),
     t("dialogflowpage_v1alpha1"),

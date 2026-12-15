@@ -15,6 +15,7 @@ return function()
     t("aiplatformmodel_v1alpha1"),
     t("aiplatformmodeldeploymentmonitoringjob_v1alpha1"),
     t("aiplatformmodelmonitor_v1alpha1"),
+    t("aiplatformnasjob_v1alpha1"),
     t("aiplatformnotebookexecutionjob_v1alpha1"),
     t("aiplatformnotebookruntimetemplate_v1alpha1"),
     t("aiplatformonlineevaluator_v1alpha1"),

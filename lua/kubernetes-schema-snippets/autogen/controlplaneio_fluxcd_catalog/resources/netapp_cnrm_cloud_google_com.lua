@@ -11,6 +11,8 @@ return function()
     t("netappkmsconfig_v1alpha1"),
     t("netappquotarule_v1alpha1"),
     t("netappreplication_v1alpha1"),
+    t("netappstoragepool_v1alpha1"),
+    t("netappvolume_v1alpha1"),
     i(nil, "resource"),
   }
 end

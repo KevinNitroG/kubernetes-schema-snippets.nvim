@@ -5,6 +5,7 @@ local i = ls.insert_node
 return function()
   return {
     t("migrationcentergroup_v1alpha1"),
+    t("migrationcenterimportdatafile_v1alpha1"),
     t("migrationcenterimportjob_v1alpha1"),
     t("migrationcenterpreferenceset_v1alpha1"),
     t("migrationcenterreport_v1alpha1"),
