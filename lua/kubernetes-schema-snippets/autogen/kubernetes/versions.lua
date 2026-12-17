@@ -288,6 +288,7 @@ return function()
     t("v1.37.2"),
     t("v1.37.3"),
     t("v1.37.4"),
+    t("v1.38.0"),
     i(nil, "version"),
   }
 end
