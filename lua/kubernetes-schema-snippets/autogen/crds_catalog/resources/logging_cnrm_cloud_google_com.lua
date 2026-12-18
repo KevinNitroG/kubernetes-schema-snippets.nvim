@@ -9,6 +9,7 @@ return function()
     t("logginglogbucket_v1beta1"),
     t("logginglogexclusion_v1beta1"),
     t("logginglogmetric_v1beta1"),
+    t("logginglogscope_v1alpha1"),
     t("logginglogsink_v1beta1"),
     t("logginglogview_v1beta1"),
     i(nil, "resource"),

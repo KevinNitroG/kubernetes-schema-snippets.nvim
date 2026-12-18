@@ -4,7 +4,9 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("edgenetworkinterconnectattachment_v1alpha1"),
     t("edgenetworknetwork_v1beta1"),
+    t("edgenetworkrouter_v1alpha1"),
     t("edgenetworksubnet_v1beta1"),
     i(nil, "resource"),
   }

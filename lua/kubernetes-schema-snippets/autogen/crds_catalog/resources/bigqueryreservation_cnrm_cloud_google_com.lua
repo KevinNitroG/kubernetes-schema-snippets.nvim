@@ -9,6 +9,7 @@ return function()
     t("bigqueryreservationcapacitycommitment_v1alpha1"),
     t("bigqueryreservationreservation_v1alpha1"),
     t("bigqueryreservationreservation_v1beta1"),
+    t("bigqueryreservationreservationgroup_v1alpha1"),
     i(nil, "resource"),
   }
 end

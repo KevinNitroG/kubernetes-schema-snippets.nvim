@@ -9,8 +9,11 @@ return function()
     t("storagebucket_v1beta1"),
     t("storagebucketaccesscontrol_v1beta1"),
     t("storagedefaultobjectaccesscontrol_v1beta1"),
+    t("storagefolder_v1alpha1"),
     t("storagehmackey_v1alpha1"),
+    t("storagemanagedfolder_v1alpha1"),
     t("storagenotification_v1beta1"),
+    t("storagerapidcache_v1alpha1"),
     i(nil, "resource"),
   }
 end

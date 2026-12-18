@@ -6,6 +6,7 @@ return function()
   return {
     t("rediscluster_v1alpha1"),
     t("rediscluster_v1beta1"),
+    t("redisclusterendpoint_v1alpha1"),
     t("redisinstance_v1beta1"),
     i(nil, "resource"),
   }

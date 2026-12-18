@@ -5,6 +5,7 @@ local i = ls.insert_node
 return function()
   return {
     t("cloudtasksqueue_v1alpha1"),
+    t("tasksqueue_v1alpha1"),
     i(nil, "resource"),
   }
 end

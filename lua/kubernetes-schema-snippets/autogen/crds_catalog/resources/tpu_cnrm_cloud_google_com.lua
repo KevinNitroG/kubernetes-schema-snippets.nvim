@@ -5,6 +5,8 @@ local i = ls.insert_node
 return function()
   return {
     t("tpunode_v1alpha1"),
+    t("tpuqueuedresource_v1alpha1"),
+    t("tpuvirtualmachine_v1alpha1"),
     i(nil, "resource"),
   }
 end

@@ -6,6 +6,7 @@ return function()
   return {
     t("runjob_v1beta1"),
     t("runservice_v1beta1"),
+    t("runworkerpool_v1alpha1"),
     i(nil, "resource"),
   }
 end

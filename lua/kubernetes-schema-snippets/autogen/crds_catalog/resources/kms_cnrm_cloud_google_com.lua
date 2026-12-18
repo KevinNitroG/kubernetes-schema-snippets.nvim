@@ -8,6 +8,7 @@ return function()
     t("kmsautokeyconfig_v1beta1"),
     t("kmscryptokey_v1beta1"),
     t("kmscryptokeyversion_v1alpha1"),
+    t("kmsekmconnection_v1alpha1"),
     t("kmsimportjob_v1alpha1"),
     t("kmsimportjob_v1beta1"),
     t("kmskeyhandle_v1alpha1"),

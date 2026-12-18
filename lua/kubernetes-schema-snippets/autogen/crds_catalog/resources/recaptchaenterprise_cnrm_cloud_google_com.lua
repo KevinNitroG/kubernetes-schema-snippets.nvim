@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("recaptchaenterprisefirewallpolicy_v1alpha1"),
     t("recaptchaenterprisekey_v1beta1"),
     i(nil, "resource"),
   }

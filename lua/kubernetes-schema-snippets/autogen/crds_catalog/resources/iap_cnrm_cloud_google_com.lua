@@ -8,6 +8,7 @@ return function()
     t("iapidentityawareproxyclient_v1beta1"),
     t("iapsettings_v1alpha1"),
     t("iapsettings_v1beta1"),
+    t("iaptunneldestgroup_v1alpha1"),
     i(nil, "resource"),
   }
 end

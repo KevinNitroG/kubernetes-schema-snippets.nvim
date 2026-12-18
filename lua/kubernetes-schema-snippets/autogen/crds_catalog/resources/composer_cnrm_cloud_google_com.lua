@@ -6,6 +6,8 @@ return function()
   return {
     t("composerenvironment_v1alpha1"),
     t("composerenvironment_v1beta1"),
+    t("composeruserworkloadsconfigmap_v1alpha1"),
+    t("composeruserworkloadssecret_v1alpha1"),
     i(nil, "resource"),
   }
 end
