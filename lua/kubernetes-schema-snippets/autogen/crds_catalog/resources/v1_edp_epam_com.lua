@@ -10,6 +10,7 @@ return function()
     t("keycloakauthflow_v1"),
     t("keycloakclient_v1"),
     t("keycloakclientscope_v1"),
+    t("keycloakorganization_v1alpha1"),
     t("keycloakrealm_v1"),
     t("keycloakrealmcomponent_v1"),
     t("keycloakrealmgroup_v1"),
