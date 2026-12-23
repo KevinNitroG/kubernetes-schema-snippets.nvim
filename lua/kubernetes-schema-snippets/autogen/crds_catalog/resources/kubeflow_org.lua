@@ -11,6 +11,8 @@ return function()
     t("poddefault_v1alpha1"),
     t("profile_v1"),
     t("profile_v1beta1"),
+    t("workspace_v1beta1"),
+    t("workspacekind_v1beta1"),
     i(nil, "resource"),
   }
 end
