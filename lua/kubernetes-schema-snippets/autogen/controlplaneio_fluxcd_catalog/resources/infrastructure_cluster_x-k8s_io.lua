@@ -4,6 +4,8 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("arocluster_v1beta2"),
+    t("aromachinepool_v1beta2"),
     t("awscluster_v1beta1"),
     t("awscluster_v1beta2"),
     t("awsclustercontrolleridentity_v1beta1"),

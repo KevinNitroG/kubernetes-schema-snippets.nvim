@@ -4,6 +4,7 @@ local i = ls.insert_node
 
 return function()
   return {
+    t("arocontrolplane_v1beta2"),
     t("awsmanagedcontrolplane_v1beta1"),
     t("awsmanagedcontrolplane_v1beta2"),
     t("awsmanagedcontrolplanetemplate_v1beta2"),
