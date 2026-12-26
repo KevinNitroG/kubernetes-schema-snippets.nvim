@@ -21,6 +21,7 @@ return function()
     t("instance_v1beta3"),
     t("instanceroleassociation_v1beta1"),
     t("instancestate_v1beta1"),
+    t("integration_v1beta1"),
     t("optiongroup_v1beta1"),
     t("parametergroup_v1beta1"),
     t("proxy_v1beta1"),

@@ -11,6 +11,7 @@ return function()
     t("hsmclientcertificate_v1beta1"),
     t("hsmconfiguration_v1beta1"),
     t("parametergroup_v1beta1"),
+    t("resourcepolicy_v1beta1"),
     t("scheduledaction_v1beta1"),
     t("snapshotcopygrant_v1beta1"),
     t("snapshotschedule_v1beta1"),

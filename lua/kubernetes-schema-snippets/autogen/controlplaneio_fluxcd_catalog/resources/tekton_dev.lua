@@ -9,6 +9,7 @@ return function()
     t("pipeline_v1beta1"),
     t("pipelinerun_v1"),
     t("pipelinerun_v1beta1"),
+    t("stepaction_v1"),
     t("stepaction_v1alpha1"),
     t("stepaction_v1beta1"),
     t("task_v1"),
