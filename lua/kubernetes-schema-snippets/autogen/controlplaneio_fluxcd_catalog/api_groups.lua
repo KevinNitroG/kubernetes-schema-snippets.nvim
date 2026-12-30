@@ -234,6 +234,7 @@ return function()
     t("cloudcontrolspartner.cnrm.cloud.google.com"),
     t("clouddeploy.cnrm.cloud.google.com"),
     t("clouddms.cnrm.cloud.google.com"),
+    t("cloudflare-gateway-controller.io"),
     t("cloudformation.aws.m.upbound.io"),
     t("cloudformation.aws.upbound.io"),
     t("cloudfront.aws.m.upbound.io"),
